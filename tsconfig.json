@@ -1,0 +1,3 @@
+{
+  "extends": "@Kutubee-flash-cards/config/tsconfig.base.json"
+}
